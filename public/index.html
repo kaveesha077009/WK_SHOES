@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WK Shoes — Online Shoe Shop Sri Lanka</title>
+  <link rel="icon" type="image/jpeg" href="/assets/wk-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <span class="topbar-highlight">Sri Lanka Islandwide Delivery</span> &bull; Cash on Delivery &amp; Bank Transfer &bull; WhatsApp Orders: <strong id="topbarWhatsapp">0767462070</strong>
+      </div>
+      <div class="topbar-links">
+        <a href="#track">Track Order</a>
+        <a href="/admin">Admin Login</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link">
+        <img src="/assets/wk-logo.jpg" alt="WK Shoes Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">WK <span>SHOES</span></span>
+          <span class="brand-sub">Sri Lanka Footwear</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#shop">Shop All</a>
+        <a href="#categories">Categories</a>
+        <a href="#track">Track Order</a>
+        <a href="#whatsapp-support">WhatsApp Support</a>
+        <a href="/admin">Admin Portal</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box-header">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="headerSearch" placeholder="Search sneakers, size...">
+        </div>
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Open shopping cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="cartCountBadge">0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">&#9733; Sri Lanka's Trusted Footwear Store</div>
+          <h1 id="heroHeadline">Built for Every <span class="accent">Stride</span> Across Sri Lanka</h1>
+          <p class="hero-sub" id="heroSubheadline">
+            Discover curated sneakers, handcrafted leather formal shoes, and daily essentials with Cash on Delivery &amp; instant WhatsApp ordering.
+          </p>
+          <div class="hero-ctas">
+            <a href="#shop" class="btn btn-primary">Shop Footwear Collection</a>
+            <a href="https://wa.me/94767462070" id="heroWaLink" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              Order via WhatsApp (<span id="heroWaNum">0767462070</span>)
+            </a>
+            <a href="#track" class="btn btn-outline-light">Track My Order</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-title">Cash on Delivery</span>
+              <span class="trust-desc">Pay safely at your doorstep</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-title">All 25 Districts</span>
+              <span class="trust-desc" id="deliverySummaryTrust">Colombo Rs. 350 &bull; Islandwide Rs. 500</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-title">Direct WhatsApp Desk</span>
+              <span class="trust-desc">Fast size advice &amp; order updates</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase" id="heroShowcase">
+          <div class="hero-showcase-media">
+            <img id="heroFeatureImg" src="/assets/products/sneaker-black-gold.jpg" alt="WK Shoes Featured Sneaker">
+          </div>
+          <div class="hero-showcase-footer">
+            <div>
+              <div class="hero-card-label" id="heroFeatureBadge">Featured Drop</div>
+              <div class="hero-card-name" id="heroFeatureName">WK Apex Velocity Runner</div>
+            </div>
+            <div style="text-align:right">
+              <div class="hero-card-price" id="heroFeaturePrice">Rs. 12,500</div>
+              <button type="button" class="btn btn-primary btn-sm" id="heroFeatureBtn" style="margin-top:6px;">Select Size</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories + Catalog -->
+    <section class="section" id="shop">
+      <div class="container">
+        <div class="section-header" id="categories">
+          <div>
+            <h2 class="section-title">Explore Footwear Collection</h2>
+            <p class="section-sub">Pick your size, add to cart, and confirm directly to WK Shoes WhatsApp.</p>
+          </div>
+          <span class="result-count" id="catalogCountLabel">Loading products...</span>
+        </div>
+
+        <div class="category-strip" id="categoryStrip"></div>
+
+        <div class="filter-bar">
+          <div class="filter-controls">
+            <input type="search" id="catalogSearch" class="filter-input" placeholder="Search shoe name, brand, color...">
+            <select id="sizeFilter" class="filter-select" aria-label="Filter by shoe size">
+              <option value="">All Sizes</option>
+            </select>
+            <select id="priceFilter" class="filter-select" aria-label="Filter by price">
+              <option value="">Any Price</option>
+              <option value="5000">Under Rs. 5,000</option>
+              <option value="10000">Under Rs. 10,000</option>
+              <option value="15000">Under Rs. 15,000</option>
+            </select>
+            <select id="sortFilter" class="filter-select" aria-label="Sort products">
+              <option value="featured">Featured First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="newest">Newest Arrivals</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Direct Banner -->
+    <section class="section" id="whatsapp-support" style="padding-top: 10px;">
+      <div class="container">
+        <div class="whatsapp-banner">
+          <div>
+            <h2>Need Sizing Help or Custom Bulk Orders?</h2>
+            <p>
+              Chat directly with WK Shoes on WhatsApp (<strong id="bannerWaNumber">0767462070</strong>). Send us a screenshot, ask for insole measurements, or place your order right away.
+            </p>
+          </div>
+          <a href="https://wa.me/94767462070" id="bannerWaLink" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            Chat on WhatsApp Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Track Order -->
+    <section class="section" id="track">
+      <div class="container">
+        <div class="track-card">
+          <h2 class="section-title" style="margin-bottom: 4px;">Track Your WK Shoes Order</h2>
+          <p class="section-sub">Enter your Order Number (e.g. <code>WK-20261215-0006</code>) and the phone number used at checkout.</p>
+          <form class="track-form" id="trackForm">
+            <input type="text" id="trackOrderNumber" class="input-field" placeholder="Order Number (e.g. WK-20261215-0006)" required>
+            <input type="tel" id="trackPhone" class="input-field" placeholder="Phone Number (e.g. 0767462070)" required>
+            <button type="submit" class="btn btn-dark">Check Status</button>
+          </form>
+          <div id="trackResultContainer"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-link" style="margin-bottom: 12px;">
+            <img src="/assets/wk-logo.jpg" alt="WK Shoes" class="brand-logo" style="width:44px;height:44px;">
+            <div class="brand-text">
+              <span class="brand-name">WK <span>SHOES</span></span>
+              <span class="brand-sub">Sri Lanka</span>
+            </div>
+          </div>
+          <p id="footerTagline" style="font-size:0.88rem; margin:0 0 10px;">
+            Quality footwear delivered across Sri Lanka with Cash on Delivery &amp; WhatsApp confirmation.
+          </p>
+          <p id="footerAddress" style="font-size:0.84rem; color:#9aa1af; margin:0;">
+            No. 142, Galle Road, Colombo 03, Sri Lanka
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Shop</h4>
+          <ul class="footer-list" id="footerCategories"></ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Customer Service</h4>
+          <ul class="footer-list">
+            <li><a href="#track">Track Your Order</a></li>
+            <li><a href="#whatsapp-support">WhatsApp Support: <span id="footerWaNum">0767462070</span></a></li>
+            <li id="footerEmail">orders@wkshoes.lk</li>
+            <li>Cash on Delivery &amp; Bank Transfer</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Store Management</h4>
+          <ul class="footer-list">
+            <li><a href="/admin">Admin Dashboard Login</a></li>
+            <li><a href="/admin#orders">Manage Orders</a></li>
+            <li><a href="/admin#analytics">Monthly Income Summary</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="yearSpan">2026</span> WK Shoes Sri Lanka. All rights reserved.</span>
+        <span>WhatsApp Orders Connected: <strong id="footerWaBottom">0767462070</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/94767462070" id="floatingWaBtn" target="_blank" rel="noopener" class="wa-fab" aria-label="Chat on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.78 1.21 5.46 0 9.91-4.45 9.91-9.91C21.94 6.45 17.5 2 12.04 2m5.79 14.12c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.02.9 2.17.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.53-.15.15-.31.31-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.13.07.75-.17 1.43"/></svg>
+    <span>WhatsApp Order</span>
+  </a>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3>Your Shopping Bag</h3>
+      <button type="button" class="close-icon-btn" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer">
+      <div class="summary-line">
+        <span>Subtotal</span>
+        <strong id="cartSubtotalDisplay">Rs. 0</strong>
+      </div>
+      <div class="summary-line" style="color: var(--text-muted); font-size:0.84rem;">
+        <span>Delivery (Calculated by District)</span>
+        <span id="cartDeliveryHint">Rs. 350 - Rs. 500</span>
+      </div>
+      <button type="button" class="btn btn-primary" id="proceedCheckoutBtn" disabled>
+        Proceed to Checkout &amp; WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="productModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="detailModalTitle">Product Details</h3>
+        <button type="button" class="modal-close" data-close-modal="productModal">&times;</button>
+      </div>
+      <div class="modal-body" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Checkout & WhatsApp Confirmation Modal -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="checkoutModalTitle">Checkout &amp; WhatsApp Order</h3>
+        <button type="button" class="modal-close" data-close-modal="checkoutModal">&times;</button>
+      </div>
+      <div class="modal-body" id="checkoutModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

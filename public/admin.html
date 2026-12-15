@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WK Shoes Admin Portal — Store, Inventory &amp; Income</title>
+  <link rel="icon" type="image/jpeg" href="/assets/wk-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <!-- Login Screen -->
+  <div class="login-shell" id="loginView">
+    <div class="login-card">
+      <div class="login-brand">
+        <img src="/assets/wk-logo.jpg" alt="WK Shoes">
+        <div>
+          <h1>WK <span>SHOES</span> ADMIN</h1>
+          <div style="font-size:0.78rem; color:#a1a7b3;">Sri Lanka Store Management Console</div>
+        </div>
+      </div>
+      <form id="loginForm" style="display:flex; flex-direction:column; gap:14px;">
+        <div class="form-group">
+          <label for="loginUsername">Admin Username</label>
+          <input id="loginUsername" class="input" type="text" autocomplete="username" required placeholder="Enter admin username">
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" class="input" type="password" autocomplete="current-password" required placeholder="Enter password">
+        </div>
+        <div id="loginError" style="color:var(--red); font-size:0.84rem; display:none;"></div>
+        <button type="submit" class="btn btn-primary" id="loginSubmitBtn" style="padding:12px;">Sign In to Admin Panel</button>
+      </form>
+      <div style="margin-top:16px; padding-top:14px; border-top:1px solid var(--border); display:flex; justify-content:space-between; font-size:0.84rem;">
+        <a href="/" style="color:var(--muted);">&larr; Back to WK Shoes Storefront</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard Shell -->
+  <div class="admin-shell" id="adminApp" style="display:none;">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <img src="/assets/wk-logo.jpg" alt="WK Shoes">
+        <div>
+          <div class="sidebar-title">WK <span>SHOES</span></div>
+          <div class="sidebar-sub">Admin Console</div>
+        </div>
+      </div>
+
+      <nav class="side-nav" id="sideNav">
+        <button type="button" class="side-link active" data-tab="dashboard">
+          <span>Dashboard &amp; Income</span>
+        </button>
+        <button type="button" class="side-link" data-tab="orders">
+          <span>Orders &amp; WhatsApp</span>
+          <span class="nav-pill" id="pendingOrdersPill">0</span>
+        </button>
+        <button type="button" class="side-link" data-tab="products">
+          <span>Products</span>
+        </button>
+        <button type="button" class="side-link" data-tab="categories">
+          <span>Categories</span>
+        </button>
+        <button type="button" class="side-link" data-tab="inventory">
+          <span>Inventory &amp; Stock</span>
+          <span class="nav-pill" id="lowStockPill">0</span>
+        </button>
+        <button type="button" class="side-link" data-tab="settings">
+          <span>Store Settings &amp; Login</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div style="font-size:0.78rem; color:#9ca3af; padding:0 6px;">
+          Signed in as <strong id="adminUserLabel" style="color:#fff;">admin</strong>
+        </div>
+        <a href="/" target="_blank" rel="noopener" class="btn btn-outline" style="background:rgba(255,255,255,0.06); color:#fff; border-color:rgba(255,255,255,0.16);">
+          Open Live Shop &nearr;
+        </a>
+        <button type="button" class="btn btn-danger" id="logoutBtn">Log Out</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <button type="button" class="btn btn-outline mobile-side-toggle" id="mobileSideToggle">&#9776;</button>
+          <h2 class="topbar-title" id="pageTitle">Dashboard &amp; Monthly Income Summary</h2>
+        </div>
+        <div class="toolbar">
+          <button type="button" class="btn btn-outline btn-xs" id="refreshAllBtn">Refresh Data</button>
+          <button type="button" class="btn btn-primary btn-xs" id="quickAddProductBtn">+ Add Shoe</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="alert-banner" id="defaultPassBanner" style="display:none;">
+          <div>
+            <strong>Security Reminder:</strong> You are still using the starter admin password. Update your admin username and password in Store Settings.
+          </div>
+          <button type="button" class="btn btn-dark btn-xs" id="goChangePassBtn">Change Password Now</button>
+        </div>
+
+        <div id="tabContent"></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Admin Modal -->
+  <div class="modal-backdrop" id="adminModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="adminModalTitle">Modal</h3>
+        <button type="button" class="modal-close" id="adminModalClose">&times;</button>
+      </div>
+      <div class="modal-body" id="adminModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="adminToast"></div>
+
+  <script src="/admin.js"></script>
+</body>
+</html>

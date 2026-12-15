@@ -1,0 +1,474 @@
+{
+  "settings": {
+    "shopName": "WK Shoes",
+    "tagline": "Step Into Precision — Sri Lanka's Online Footwear Destination",
+    "whatsappLocal": "0767462070",
+    "whatsappIntl": "94767462070",
+    "email": "orders@wkshoes.lk",
+    "address": "No. 142, Galle Road, Colombo 03, Sri Lanka",
+    "currency": "Rs.",
+    "colomboDeliveryFee": 350,
+    "outstationDeliveryFee": 500,
+    "freeDeliveryThreshold": 18000,
+    "lowStockThreshold": 3,
+    "bankDetails": "Commercial Bank | Acc: 8004512890 | Name: WK Shoes | Branch: Kollupitiya",
+    "heroHeadline": "Built for Every Stride Across Sri Lanka",
+    "heroSubheadline": "Discover curated sneakers, handcrafted leather formal shoes, and daily essentials with Cash on Delivery & instant WhatsApp ordering."
+  },
+  "admin": {
+    "username": "admin",
+    "passwordHash": "65536$mltdgpP61yUWnWLDtmaEQQ==$b3tZ191hTs9rLbe3wkdt4zTCF2MglT9amn2JCUU0yYU=",
+    "mustChangePassword": true,
+    "sessionSecret": "kWHnO3TJ2DkGNFIFCqWSx9Y18W0BGDVJqeKPpnZdHck",
+    "sessionVersion": 1
+  },
+  "categories": [
+    {
+      "id": "cat-running",
+      "name": "Running & Sport",
+      "slug": "running-sport",
+      "description": "High-energy athletic trainers built for speed and comfort.",
+      "sortOrder": 1,
+      "active": true
+    },
+    {
+      "id": "cat-sneakers",
+      "name": "Men's Sneakers",
+      "slug": "mens-sneakers",
+      "description": "Crisp everyday street & court classics.",
+      "sortOrder": 2,
+      "active": true
+    },
+    {
+      "id": "cat-formal",
+      "name": "Formal & Office",
+      "slug": "formal-office",
+      "description": "Refined leather Oxfords and workwear essentials.",
+      "sortOrder": 3,
+      "active": true
+    },
+    {
+      "id": "cat-loafers",
+      "name": "Casual & Loafers",
+      "slug": "casual-loafers",
+      "description": "Breathable suede slip-ons and smart casual pairs.",
+      "sortOrder": 4,
+      "active": true
+    },
+    {
+      "id": "cat-women",
+      "name": "Women's Footwear",
+      "slug": "womens-footwear",
+      "description": "Modern lifestyle silhouettes with cushioned comfort.",
+      "sortOrder": 5,
+      "active": true
+    },
+    {
+      "id": "cat-slides",
+      "name": "Slides & Sandals",
+      "slug": "slides-sandals",
+      "description": "Ultra-light comfort slides for daily wear.",
+      "sortOrder": 6,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-wk-apex",
+      "sku": "WK-RUN-01",
+      "name": "WK Apex Velocity Runner",
+      "categoryId": "cat-running",
+      "brand": "WK Performance",
+      "sellingPrice": 12500,
+      "costPrice": 7800,
+      "compareAtPrice": 14900,
+      "color": "Obsidian Black / Gold",
+      "description": "Engineered dual-density mesh upper with responsive gold-trimmed midsole cushioning designed for Sri Lankan roads and gym sessions.",
+      "images": [
+        "/assets/products/sneaker-black-gold.jpg"
+      ],
+      "sizes": {
+        "40": 3,
+        "41": 6,
+        "42": 5,
+        "43": 4,
+        "44": 3
+      },
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-10T09:00:00Z"
+    },
+    {
+      "id": "prod-wk-court",
+      "sku": "WK-SNK-02",
+      "name": "WK Urban Court Low",
+      "categoryId": "cat-sneakers",
+      "brand": "WK Originals",
+      "sellingPrice": 9800,
+      "costPrice": 6100,
+      "compareAtPrice": 11500,
+      "color": "Crisp White / Tan",
+      "description": "Clean full-grain synthetic leather low-top court sneaker with stitched cupsole and padded collar for effortless everyday pairing.",
+      "images": [
+        "/assets/products/sneaker-white-court.jpg"
+      ],
+      "sizes": {
+        "39": 3,
+        "40": 5,
+        "41": 8,
+        "42": 6,
+        "43": 4,
+        "44": 2
+      },
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-12T10:30:00Z"
+    },
+    {
+      "id": "prod-wk-oxford",
+      "sku": "WK-FRM-03",
+      "name": "Colombo Heritage Leather Oxford",
+      "categoryId": "cat-formal",
+      "brand": "WK Reserve",
+      "sellingPrice": 15900,
+      "costPrice": 9500,
+      "compareAtPrice": 18500,
+      "color": "Espresso Brown",
+      "description": "Hand-finished genuine leather Oxford with cushioned arch insole, anti-slip rubber-injected sole, and tailored formal profile.",
+      "images": [
+        "/assets/products/formal-brown-oxford.jpg"
+      ],
+      "sizes": {
+        "40": 3,
+        "41": 4,
+        "42": 5,
+        "43": 3,
+        "44": 2
+      },
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-14T11:00:00Z"
+    },
+    {
+      "id": "prod-wk-loafer",
+      "sku": "WK-LOF-04",
+      "name": "Galle Suede Penny Loafer",
+      "categoryId": "cat-loafers",
+      "brand": "WK Reserve",
+      "sellingPrice": 11200,
+      "costPrice": 6900,
+      "compareAtPrice": 12800,
+      "color": "Midnight Navy",
+      "description": "Soft brushed navy suede loafer featuring hand-stitched apron toe and flexible lightweight outsole for smart-casual occasions.",
+      "images": [
+        "/assets/products/loafer-suede-navy.jpg"
+      ],
+      "sizes": {
+        "40": 4,
+        "41": 5,
+        "42": 4,
+        "43": 2,
+        "44": 1
+      },
+      "featured": false,
+      "active": true,
+      "createdAt": "2026-11-18T14:00:00Z"
+    },
+    {
+      "id": "prod-wk-aura",
+      "sku": "WK-WMN-05",
+      "name": "Aura Cloud Lifestyle Trainer",
+      "categoryId": "cat-women",
+      "brand": "WK Women",
+      "sellingPrice": 10500,
+      "costPrice": 6400,
+      "compareAtPrice": 12200,
+      "color": "Cream Beige / Rose Gold",
+      "description": "Sculpted lightweight lifestyle sneaker in warm neutral tones with memory-foam footbed for all-day walking comfort.",
+      "images": [
+        "/assets/products/women-beige-trainer.jpg"
+      ],
+      "sizes": {
+        "36": 4,
+        "37": 6,
+        "38": 5,
+        "39": 4,
+        "40": 3
+      },
+      "featured": true,
+      "active": true,
+      "createdAt": "2026-11-20T09:30:00Z"
+    },
+    {
+      "id": "prod-wk-slide",
+      "sku": "WK-SLD-06",
+      "name": "WK Lounge Recovery Slide",
+      "categoryId": "cat-slides",
+      "brand": "WK Essentials",
+      "sellingPrice": 3900,
+      "costPrice": 2100,
+      "compareAtPrice": 4800,
+      "color": "Charcoal / Gold",
+      "description": "Contoured EVA recovery slide with matte textured strap and subtle gold accent. Water-resistant and ultra-cushioned.",
+      "images": [
+        "/assets/products/slide-charcoal-gold.jpg"
+      ],
+      "sizes": {
+        "39": 5,
+        "40": 7,
+        "41": 9,
+        "42": 8,
+        "43": 5,
+        "44": 4
+      },
+      "featured": false,
+      "active": true,
+      "createdAt": "2026-11-22T15:00:00Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-0eaf8404",
+      "orderNumber": "WK-20261215-0006",
+      "createdAt": "2026-12-15T13:49:35.794902800Z",
+      "monthKey": "2026-12",
+      "customerName": "kaveesh rashmika",
+      "customerPhone": "0771288254",
+      "customerWhatsappIntl": "94771288254",
+      "address": "no 17 1st step kotigawatta dikkumbura",
+      "city": "ahangama",
+      "district": "Galle",
+      "paymentMethod": "COD",
+      "status": "PENDING",
+      "paymentStatus": "UNPAID",
+      "items": [
+        {
+          "productId": "prod-wk-apex",
+          "productName": "WK Apex Velocity Runner",
+          "sku": "WK-RUN-01",
+          "categoryId": "cat-running",
+          "size": "40",
+          "qty": 1,
+          "unitPrice": 12500,
+          "unitCost": 7800,
+          "lineTotal": 12500,
+          "lineCost": 7800,
+          "image": "/assets/products/sneaker-black-gold.jpg"
+        }
+      ],
+      "subtotal": 12500,
+      "deliveryFee": 500,
+      "total": 13000,
+      "totalCost": 7800,
+      "grossProfit": 4700,
+      "stockDeducted": true,
+      "notes": "",
+      "trackingNote": ""
+    },
+    {
+      "id": "ord-1001",
+      "orderNumber": "WK-20261118-0001",
+      "createdAt": "2026-11-18T11:25:00Z",
+      "monthKey": "2026-11",
+      "customerName": "Kavinda Perera",
+      "customerPhone": "0771234567",
+      "customerWhatsappIntl": "94771234567",
+      "address": "No. 45, Baseline Road",
+      "city": "Colombo 09",
+      "district": "Colombo",
+      "paymentMethod": "COD",
+      "status": "DELIVERED",
+      "paymentStatus": "PAID",
+      "items": [
+        {
+          "productId": "prod-wk-apex",
+          "productName": "WK Apex Velocity Runner",
+          "sku": "WK-RUN-01",
+          "categoryId": "cat-running",
+          "size": "42",
+          "qty": 1,
+          "unitPrice": 12500,
+          "unitCost": 7800,
+          "lineTotal": 12500,
+          "lineCost": 7800,
+          "image": "/assets/products/sneaker-black-gold.jpg"
+        }
+      ],
+      "subtotal": 12500,
+      "deliveryFee": 350,
+      "total": 12850,
+      "totalCost": 7800,
+      "grossProfit": 4700,
+      "stockDeducted": true,
+      "notes": "Sample starter order (Colombo delivery)",
+      "trackingNote": ""
+    },
+    {
+      "id": "ord-1002",
+      "orderNumber": "WK-20261126-0002",
+      "createdAt": "2026-11-26T16:40:00Z",
+      "monthKey": "2026-11",
+      "customerName": "Dilani Fernando",
+      "customerPhone": "0714567890",
+      "customerWhatsappIntl": "94714567890",
+      "address": "No. 18, Peradeniya Road",
+      "city": "Kandy",
+      "district": "Kandy",
+      "paymentMethod": "BANK_TRANSFER",
+      "status": "DELIVERED",
+      "paymentStatus": "PAID",
+      "items": [
+        {
+          "productId": "prod-wk-aura",
+          "productName": "Aura Cloud Lifestyle Trainer",
+          "sku": "WK-WMN-05",
+          "categoryId": "cat-women",
+          "size": "38",
+          "qty": 1,
+          "unitPrice": 10500,
+          "unitCost": 6400,
+          "lineTotal": 10500,
+          "lineCost": 6400,
+          "image": "/assets/products/women-beige-trainer.jpg"
+        },
+        {
+          "productId": "prod-wk-slide",
+          "productName": "WK Lounge Recovery Slide",
+          "sku": "WK-SLD-06",
+          "categoryId": "cat-slides",
+          "size": "39",
+          "qty": 1,
+          "unitPrice": 3900,
+          "unitCost": 2100,
+          "lineTotal": 3900,
+          "lineCost": 2100,
+          "image": "/assets/products/slide-charcoal-gold.jpg"
+        }
+      ],
+      "subtotal": 14400,
+      "deliveryFee": 500,
+      "total": 14900,
+      "totalCost": 8500,
+      "grossProfit": 5900,
+      "stockDeducted": true,
+      "notes": "Sample starter order (Kandy delivery)",
+      "trackingNote": ""
+    },
+    {
+      "id": "ord-1003",
+      "orderNumber": "WK-20261206-0003",
+      "createdAt": "2026-12-06T10:15:00Z",
+      "monthKey": "2026-12",
+      "customerName": "Nishantha Silva",
+      "customerPhone": "0768899112",
+      "customerWhatsappIntl": "94768899112",
+      "address": "No. 112, Negombo Road",
+      "city": "Wattala",
+      "district": "Gampaha",
+      "paymentMethod": "COD",
+      "status": "DELIVERED",
+      "paymentStatus": "PAID",
+      "items": [
+        {
+          "productId": "prod-wk-oxford",
+          "productName": "Colombo Heritage Leather Oxford",
+          "sku": "WK-FRM-03",
+          "categoryId": "cat-formal",
+          "size": "42",
+          "qty": 1,
+          "unitPrice": 15900,
+          "unitCost": 9500,
+          "lineTotal": 15900,
+          "lineCost": 9500,
+          "image": "/assets/products/formal-brown-oxford.jpg"
+        },
+        {
+          "productId": "prod-wk-court",
+          "productName": "WK Urban Court Low",
+          "sku": "WK-SNK-02",
+          "categoryId": "cat-sneakers",
+          "size": "42",
+          "qty": 1,
+          "unitPrice": 9800,
+          "unitCost": 6100,
+          "lineTotal": 9800,
+          "lineCost": 6100,
+          "image": "/assets/products/sneaker-white-court.jpg"
+        }
+      ],
+      "subtotal": 25700,
+      "deliveryFee": 0,
+      "total": 25700,
+      "totalCost": 15600,
+      "grossProfit": 10100,
+      "stockDeducted": true,
+      "notes": "Sample starter order (Free delivery applied)",
+      "trackingNote": ""
+    },
+    {
+      "id": "ord-1004",
+      "orderNumber": "WK-20261214-0004",
+      "createdAt": "2026-12-14T14:20:00Z",
+      "monthKey": "2026-12",
+      "customerName": "Tharindu Jayasinghe",
+      "customerPhone": "0752345678",
+      "customerWhatsappIntl": "94752345678",
+      "address": "No. 88, Wakwella Road",
+      "city": "Galle",
+      "district": "Galle",
+      "paymentMethod": "COD",
+      "status": "CONFIRMED",
+      "paymentStatus": "UNPAID",
+      "items": [
+        {
+          "productId": "prod-wk-loafer",
+          "productName": "Galle Suede Penny Loafer",
+          "sku": "WK-LOF-04",
+          "categoryId": "cat-loafers",
+          "size": "41",
+          "qty": 1,
+          "unitPrice": 11200,
+          "unitCost": 6900,
+          "lineTotal": 11200,
+          "lineCost": 6900,
+          "image": "/assets/products/loafer-suede-navy.jpg"
+        }
+      ],
+      "subtotal": 11200,
+      "deliveryFee": 500,
+      "total": 11700,
+      "totalCost": 6900,
+      "grossProfit": 4300,
+      "stockDeducted": true,
+      "notes": "Sample starter order (Confirmed via WhatsApp)",
+      "trackingNote": ""
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1001",
+      "date": "2026-11-28",
+      "monthKey": "2026-11",
+      "category": "Marketing & Ads",
+      "description": "Instagram & Facebook footwear boost",
+      "amount": 3500
+    },
+    {
+      "id": "exp-1002",
+      "date": "2026-11-29",
+      "monthKey": "2026-11",
+      "category": "Packaging",
+      "description": "WK Shoes branded boxes & courier bags",
+      "amount": 1800
+    },
+    {
+      "id": "exp-1003",
+      "date": "2026-12-10",
+      "monthKey": "2026-12",
+      "category": "Marketing & Ads",
+      "description": "December holiday collection TikTok promo",
+      "amount": 4200
+    }
+  ],
+  "orderSeq": 6
+}
